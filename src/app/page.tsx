@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@smiller",
           testimonial: "Exceptional transformation of our backyard. Professional and reliable.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-panorama-green-city-park-dawn_1127-3213.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-panorama-green-city-park-dawn_1127-3213.jpg?_wi=1",
           imageAlt: "luxury landscaping garden design",
         },
         {
@@ -86,7 +86,7 @@ export default function LandingPage() {
           handle: "@echen",
           testimonial: "Stunning attention to detail. Our garden is finally perfect.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-gardening-objects_23-2148060677.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-gardening-objects_23-2148060677.jpg?_wi=1",
           imageAlt: "luxury landscaping garden design",
         },
         {
@@ -94,7 +94,7 @@ export default function LandingPage() {
           handle: "@mroberts",
           testimonial: "Top-tier service and incredible botanical knowledge.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-checking-flowers_23-2148357546.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-checking-flowers_23-2148357546.jpg?_wi=1",
           imageAlt: "luxury landscaping garden design",
         },
         {
@@ -102,11 +102,11 @@ export default function LandingPage() {
           handle: "@lwang",
           testimonial: "The hardscaping is beautiful and perfectly integrated.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/stone-path-with-grass-growing-up_1137-86.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stone-path-with-grass-growing-up_1137-86.jpg?_wi=1",
           imageAlt: "luxury landscaping garden design",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-panorama-green-city-park-dawn_1127-3213.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-panorama-green-city-park-dawn_1127-3213.jpg?_wi=2"
       imageAlt="Luxurious landscaped backyard"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -177,21 +177,21 @@ export default function LandingPage() {
         {
           title: "Lawn Maintenance",
           description: "Precision mowing and grass health care.",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-gardening-objects_23-2148060677.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-gardening-objects_23-2148060677.jpg?_wi=2",
           titleImageSrc: "http://img.b2bpic.net/free-photo/top-view-flowerpots-gardening-fork_23-2148269607.jpg",
           buttonText: "Learn More",
         },
         {
           title: "Garden Design",
           description: "Bespoke plantings and bed arrangements.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-checking-flowers_23-2148357546.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-checking-flowers_23-2148357546.jpg?_wi=2",
           titleImageSrc: "http://img.b2bpic.net/free-photo/overhead-view-male-gardener-trimming-seedling-plant-with-secateurs_23-2148165188.jpg",
           buttonText: "Learn More",
         },
         {
           title: "Hardscaping",
           description: "Premium stone and path construction.",
-          imageSrc: "http://img.b2bpic.net/free-photo/stone-path-with-grass-growing-up_1137-86.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stone-path-with-grass-growing-up_1137-86.jpg?_wi=2",
           titleImageSrc: "http://img.b2bpic.net/free-photo/stone-surface-with-grass_23-2147625863.jpg",
           buttonText: "Learn More",
         },
